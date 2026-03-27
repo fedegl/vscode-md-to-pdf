@@ -61,7 +61,7 @@ async function convertHtmlToPdf(
 
   try {
     await page.setContent(htmlContent, {
-      waitUntil: 'networkidle0',
+      waitUntil: 'domcontentloaded',
       timeout: 30000,
     });
 
